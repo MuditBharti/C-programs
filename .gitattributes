@@ -1,2 +1,217 @@
-# Auto detect text files and perform LF normalization
-* text=auto
+//1. ATM Withdrawal Validation
+
+#include <stdio.h>
+int main(){
+
+    int p,b,w;
+
+    printf("Enter Pin: ");
+    scanf("%d", &p);
+
+    if(p != 1234)
+        printf("Invalid Pin");
+    
+    else
+    {
+        printf("Enter balance: ");
+        scanf("%d", &b);
+        if(b != 15000 )
+        {
+            printf("Insufficient Balance");
+        }
+        else
+        {
+            printf("Enter withdrawal amount: ");
+            scanf("%d", &w); 
+            if(w%100 == 0)
+            {
+               printf("Withdrawl Successful");
+            }
+            else
+            {
+                printf("Amount must be a multiple of 100");
+            }
+        }        
+    }
+    return 0;
+}
+
+//2. Employee Promotion Eligibility
+
+#include <stdio.h>
+
+int main() {
+    int r,e,a;
+    printf("Enter rating : ");
+    scanf("%d", &r);
+
+    if(r>=4)
+    {
+        printf("Enter experience:");
+        scanf("%d", &e);
+        if(e>=5)
+        {
+            printf("Enter Attendance:");
+            scanf("%d", &a);
+            if(a>=90)
+            {
+                printf("Promotion Eligible");
+            }
+            else 
+                printf("Promotion Ineligible");
+            
+        }
+        else 
+            printf("Promotion Ineligible");
+    }
+    else
+        printf("Promotion Ineligible");
+    return 0;
+}
+
+
+//3. Student Scholarship Verification
+
+#include <stdio.h>
+int main()
+{
+    int m,a,i;
+    
+
+    printf("Enter Marks:");
+    scanf("%d", &m);
+    if(m>=75)
+    {
+        printf("Enter Attendance: ");
+        scanf("%d", &a);
+        if(a>=80)
+        {
+            printf("Enter family income: ");
+            scanf("%d", &i);
+            if(i<=500000)
+            {
+                printf("Scholarship Eligible");
+            }
+            else 
+                printf("Family income is more than 500000");
+        }
+        else
+            printf("Insufficient Attendance");
+
+    }
+    else
+        printf("Insufficient marks");
+
+
+    return 0;
+}
+
+
+//4. Bank Loan Eligibility
+
+#include <stdio.h>
+int main()
+{
+    int a,s,c;
+
+
+    printf("Entert Age: ");
+    scanf("%d", &a);
+
+    if(21<=a<=60)
+    {
+        printf("Enter Salary: ");
+        scanf("%d", &s);
+        if(s>=30000)
+        {
+            printf("Enter Credit Score: ");
+            scanf("%d", &c);
+            if(c>=700)
+            {
+                printf("Loan Eligible");
+            }
+            else
+                printf("Loan Illegible");
+        }
+        else
+            printf("Loan Illegible");
+    }
+    else 
+        printf("Loan Illegible");
+
+
+
+    return 0;
+}
+
+//5. Online Order Processing
+
+    #include <stdio.h>
+int main()
+{
+    int p,s,q;
+    printf("Enter Payment Value: ");
+    scanf("%d", &p);
+    if(p==1)
+    {
+        printf("Enter Stock: ");
+        scanf("%d", &s);
+        if(s>=1)
+        {
+            printf("Enter Quantity: ");
+            scanf("%d", &q);
+            if((q>=1) && (q<=s))
+            {
+                printf("Order Confirmed");
+            }
+            else
+            {
+                printf("Invalid Quantity");
+            }
+        }
+        else
+            printf("Invalid Stock");
+    }
+    else 
+        printf("Payment Unsuccessful");
+
+
+
+    return 0;
+}
+
+
+//6. Exam Eligibility
+
+#include <stdio.h>
+int main()
+{
+    int a,f,s;
+    printf("Enter Attendance: ");
+    scanf("%d", &a);
+
+    if(a>=75)
+    {
+        printf("Is examination fees paid: ");
+        scanf("%d", &f);
+        if(f==1)
+        {
+            printf("Is the assignment completed: ");
+            scanf("%d", &s);
+            if(s==1)
+            {
+                printf("Eligible for Examination");
+            }
+            else 
+                printf("Not Eligible");
+        }
+        else
+            printf("Not Eligible");
+    }
+    else
+        printf("Not Eligible");
+    return 0;
+}
+
+//7. Driving License Approval
+
