@@ -1,3 +1,6 @@
+//6. Exam Eligibility
+
+
 #include <stdio.h>
 int main()
 {
